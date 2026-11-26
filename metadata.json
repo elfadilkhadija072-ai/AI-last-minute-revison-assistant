@@ -1,0 +1,6 @@
+{
+  "name": "Assistant de révision intelligent (RAG)",
+  "description": "Assistant de révision intelligent basé sur le RAG avec PyMuPDF, sentence-transformers, ChromaDB, Gemini et Streamlit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+{
+  "summary":  "Plan d'architecture et de conception de l'Assistant de révision intelligent (RAG) en Python et Streamlit, avec pipeline modulaire sans LangChain, embeddings multilingues locaux (multilingual-e5-small), base vectorielle persistante ChromaDB et génération via l'API Gemini.",
+  "updatedAt":  "2026-11-26T21:46:32.945562869Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

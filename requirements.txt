@@ -1,0 +1,17 @@
+# Interface web en Python
+streamlit>=1.40.0
+
+# Lecture et extraction de texte depuis des fichiers PDF
+pymupdf>=1.24.10
+
+# Calcul d'embeddings multilingues en local (intfloat/multilingual-e5-small)
+sentence-transformers>=3.3.0
+
+# Base de données vectorielle locale persistante
+chromadb>=0.5.20
+
+# SDK officiel Google Gemini (nouvelle génération)
+google-genai>=1.0.0
+
+# Chargement sécurisé des variables d'environnement depuis le fichier .env
+python-dotenv>=1.0.1

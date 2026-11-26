@@ -1,0 +1,31 @@
+# Environnements virtuels Python
+venv/
+.venv/
+env/
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables d'environnement secrètes (ne jamais publier .env !)
+.env
+.env.*
+!.env.example
+
+# Base vectorielle locale ChromaDB et fichiers temporaires
+chroma_db/
+*.sqlite3
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Dépendances / builds JS éventuels
+node_modules/
+build/
+dist/
+coverage/
